@@ -1,124 +1,100 @@
 # Omar Lengua Suárez
-### AI Software Developer | Python & GenAI · Java & Spring Boot · Data Engineering
+### Data Engineer | SQL, Python, PySpark, Azure, GCP y GenAI Aplicada
 
-Madrid, España · **Disponibilidad para incorporación inmediata** (Híbrido / Remoto / Presencial)
+Madrid, España | **Disponibilidad inmediata** (híbrido o remoto) | Inglés B2
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/omarlengua)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:omarns21@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/Omarlsant)
+[![Portfolio](https://img.shields.io/badge/Portfolio-0284C7?style=flat&logo=googlechrome&logoColor=white)](https://omarlsant.github.io/omarlsant-portfolio/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logoColor=white)](https://www.linkedin.com/in/omar-lengua/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:omarns21@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/omarlsant)
 
 ---
 
 ## Sobre mí
 
-Soy desarrollador de software enfocado en construir aplicaciones donde la **Inteligencia Artificial y el procesamiento de datos se integran sobre arquitecturas backend robustas, limpias y listas para producción**. Mi trabajo diario se centra en el ecosistema **Python (IA Generativa, flujos RAG y APIs REST)** y en el desarrollo empresarial con **Java (Spring Boot)**.
+Me enfoco en ingeniería de datos, backend e IA aplicada. Actualmente curso el **Máster en Big Data y Data Engineering en Tajamar** (Madrid).
 
-Mi perfil combina la ingeniería de software con una base previa en **Banca y Finanzas**, experiencia técnica en entornos productivos reales (**Cosmeticar - Comparayrepara SL** con Laravel, MySQL y Vue.js) y trayectoria coordinando operativas bajo alta exigencia. Esta experiencia me aporta una perspectiva orientada al negocio: entiendo que el código no solo debe ser técnicamente correcto, sino responder a objetivos claros de producto y aportar valor medible.
-
-Actualmente continúo profundizando mis capacidades técnicas cursando el **Máster en Big Data & Data Engineering en Tajamar**, con especial foco en el ecosistema de **Microsoft Azure**. Busco unirme a un equipo de ingeniería donde aportar compromiso, proactividad resolutiva y rigor técnico desde el primer día.
-
----
-
-## Stack Tecnológico
-
-### Inteligencia Artificial & Data Engineering
-*Desarrollo de pipelines RAG, búsqueda semántica con bases de datos vectoriales, orquestación de LLMs locales y cloud, y modelado predictivo con flujos completos de Machine Learning.*
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-121011?style=flat-square&logo=chainlink&logoColor=white)
-![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat-square&logo=databricks&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=flat-square&logo=scikit-learn&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=flat-square&logo=numpy&logoColor=white)
-
-### Backend & Persistencia
-*Diseño de APIs RESTful bajo arquitectura por capas, principios SOLID, inyección de dependencias, gestión transaccional y optimización de bases de datos relacionales.*
-
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=spring-boot&logoColor=white)
-![Hibernate](https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=Hibernate&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-%23777BB4.svg?style=flat-square&logo=php&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-
-### Frontend & Interfaces
-*Construcción de interfaces de usuario reactivas, modulares y con tipado estático, conectadas de extremo a extremo con servicios backend.*
-
-![TypeScript](https://img.shields.io/badge/TypeScript-%233178C6.svg?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23323330.svg?style=flat-square&logo=javascript&logoColor=%23F7DF1E)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=flat-square&logo=react&logoColor=%2361DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Vue.js](https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-%2338B2AC.svg?style=flat-square&logo=tailwind-css&logoColor=white)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white)
-
-### Cloud, DevOps & Calidad
-*Contenedorización para entornos reproducibles, pipelines CI/CD, control de versiones colaborativo y cobertura de pruebas automatizadas.*
-
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=flat-square&logo=docker&logoColor=white)
-![Azure](https://img.shields.io/badge/Microsoft_Azure-%230089D6.svg?style=flat-square&logo=microsoft-azure&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=flat-square&logo=git&logoColor=white)
-![Maven](https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apache-maven&logoColor=white)
-![Pytest](https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Jest](https://img.shields.io/badge/Jest-%23C21325.svg?style=flat-square&logo=jest&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+Trabajé como desarrollador Full Stack en **Cosmeticar - Comparayrepara SL**, construyendo APIs, reportes y pantallas web/móvil mientras cuidaba el rendimiento SQL y los datos en producción. Antes de pasar a tecnología estudié **Banca y Finanzas** mientras trabajaba de cara al cliente (reportes comerciales y coordinación de turnos exigentes), lo que me dio orden para trabajar, comunicación clara con clientes o equipos técnicos y criterio para resolver incidencias a tiempo.
 
 ---
 
 ## Proyectos Destacados
 
-### [Content GenerAItor](https://github.com/Omarlsant/content-generaitor)
-**Plataforma Full-Stack de IA Generativa con arquitectura RAG e indexación documental.**
-- **Problema & Solución:** Generación de contenido asistida e investigación factual sobre documentos privados, reduciendo alucinaciones mediante grounding y búsqueda contextual.
-- **Implementación Técnica:** Pipeline RAG orquestado con **LangChain** y embeddings almacenados en **ChromaDB**. Enrutamiento híbrido de modelos (modelos locales con **Ollama** y cloud con **Gemini Flash**) servidos mediante API REST en **FastAPI**, integrados a una SPA en **React + TypeScript**.
-- **Stack:** FastAPI, LangChain, ChromaDB, Ollama, Gemini Flash, React, TypeScript, Tailwind CSS, Docker.
+### NovaBank FCP Lakehouse *(datos sintéticos)*
+- Plataforma Lakehouse contra fraude bancario y blanqueo (AML) con arquitectura Medallion en **PySpark y Delta Lake** (~500.000 transacciones), validación y cuarentena en **Pandera**, alertas en tiempo real con **Redpanda**, IA explicable (**SHAP y MLflow**), analítica en **DuckDB**, parametrización **Azure ADLS Gen2** y 33 pruebas automatizadas con CI.
 
-### [SpringHotelApp](https://github.com/Omarlsant/spring-hotel-app)
-**Sistema de gestión hotelera en arquitectura modular por capas.**
-- **Problema & Solución:** Administración centralizada de inventario de habitaciones, reservas, clientes y gestión operativa de incidencias hoteleras.
-- **Implementación Técnica:** Separación estricta de responsabilidades bajo patrón MVC (Controller, Service, DAO), autenticación y autorización de usuarios, gestión transaccional con SQL relacional y manejo centralizado de excepciones.
-- **Stack:** Java, Spring Boot / Spring MVC, SQL, JSP, Maven.
+### SentinelPay *(datos sintéticos y benchmarks locales)*
+- Motor híbrido de autorización financiera y control de fraude: ingesta batch en **Python y MySQL** (~884.000 pagos en ~9 s) + servicio de autorización concurrente con integridad ACID en **Java 21 y Spring Boot**. En benchmarks locales pasó de ~40 a ~400 pagos/s y redujo la latencia de ~425 ms a ~31 ms (34 pruebas automatizadas).
 
-### [Housing Price Prediction](https://github.com/Omarlsant/housing-price-prediction)
-**API REST de predicción inmobiliaria basada en Machine Learning.**
-- **Problema & Solución:** Estimación automatizada de valores residenciales a partir de indicadores demográficos y espaciales del dataset *California Housing*.
-- **Implementación Técnica:** Flujo completo de Data Science que abarca análisis exploratorio (EDA), ingeniería de características con Pandas/NumPy, entrenamiento y validación de modelos Random Forest con scikit-learn, desplegados y expuestos mediante microservicio en Flask.
-- **Stack:** Python, Flask, scikit-learn, Pandas, NumPy.
+### Hogar Kit *(proyecto en equipo - 1.er puesto Hackathon Devoteam y Google Madrid)*
+- Tienda online (~50 productos) desarrollada en equipo (1.º/6 equipos, 100 % de hitos) en **Python (Django)** y **React**, con asistente **Gemini / Vertex AI** protegido contra *prompt injection*, validación de pedidos en servidor, telemetría estructurada y despliegue con Docker en **Google Cloud Run** (8 pruebas automatizadas).
 
-### [Flight Feel Analyzer](https://github.com/Omarlsant/flight-feel-analyzer)
-**Microservicio predictivo de satisfacción y experiencia de pasajeros.**
-- **Problema & Solución:** Clasificación y scoring en tiempo real del grado de satisfacción de usuarios del sector aeronáutico según variables de servicio y vuelo.
-- **Implementación Técnica:** Limpieza de datos, entrenamiento de clasificadores supervisados y encapsulamiento en contenedor Docker conectando con persistencia en MySQL.
-- **Stack:** Python, Flask, MySQL, Docker, scikit-learn.
+> **¿Quieres ver cómo están construidos por dentro?** En mi [**portfolio**](https://omarlsant.github.io/omarlsant-portfolio/projects) tienes la arquitectura, las decisiones técnicas y los resultados de estos tres proyectos (repositorios privados, disponibles para revisión en entrevista).
 
-> *Otros proyectos en mi repositorio:* **Job Scraper** (Python + Selenium), **Digital Taximeter** (Python + Docker), **Portafolio Personal** (React + Vite + TypeScript), **Simpson's Museum** (Backend).
+### Repositorios públicos en GitHub
+- [**Content GenerAItor**](https://github.com/Omarlsant/p-XI-llm-content-generator): plataforma RAG end-to-end con FastAPI, React, LangChain, ChromaDB e inferencia híbrida (Ollama local y Gemini Flash) en Docker Compose.
+- [**SpringHotelApp**](https://github.com/Omarlsant/spring-hotel-app): aplicación web de gestión hotelera por capas con Java, Spring MVC, Hibernate y MySQL.
+- [**Crud Task**](https://github.com/Omarlsant/crud-task): API REST en Django REST Framework con rutas versionadas, validaciones y tests unitarios.
+- [**App-Comercio**](https://github.com/Omarlsant/app-comercio): dominio comercial en Java 21 puro aplicando SOLID y pruebas unitarias.
+- [**Portfolio Personal**](https://github.com/Omarlsant/omarlsant-portfolio): sitio bilingüe (ES/EN) en React, TypeScript, Vite y Tailwind CSS desplegado en GitHub Pages.
 
 ---
 
-## Cómo trabajo y qué aporto al equipo
+## Stack Tecnológico
 
-- **Rigor en la base del software:** Priorizo arquitecturas legibles, tipado fuerte y separación de responsabilidades para que el código sea mantenible y extensible por cualquier compañero.
-- **Criterio de negocio y orientación a resultados:** Mi formación en Banca y Finanzas me ayuda a entender las prioridades de rentabilidad, tiempos de entrega y necesidades reales de los usuarios.
-- **Resiliencia y resolución en producción:** Habiendo trabajado en entornos productivos y gestionado operativas bajo presión, mantengo la calma ante incidencias y me enfoco en desbloquear cuellos de botella con rapidez.
-- **Comunicación y trabajo en equipo:** Trato transparente, documentación clara y nivel de **inglés B2 (funcional)** para interactuar en entornos y documentación técnica internacional.
+**Data Engineering y Cloud**
+
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat&logo=postgresql&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-003366?style=flat&logoColor=white)
+![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat&logo=duckdb&logoColor=black)
+![Redpanda](https://img.shields.io/badge/Redpanda-E31C23?style=flat&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logoColor=black)
+![Azure](https://img.shields.io/badge/Microsoft_Azure-0078D4?style=flat&logoColor=white)
+![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
+
+**IA Aplicada**
+
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=langchain&logoColor=white)
+![ChromaDB](https://img.shields.io/badge/ChromaDB-FF6F00?style=flat&logoColor=white)
+![Gemini / Vertex AI](https://img.shields.io/badge/Gemini_%2F_Vertex_AI-4285F4?style=flat&logo=googlegemini&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat&logo=ollama&logoColor=white)
+![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikitlearn&logoColor=white)
+![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat&logo=mlflow&logoColor=white)
+
+**Backend, Frontend y DevOps**
+
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat&logo=django&logoColor=white)
+![Java 21](https://img.shields.io/badge/Java_21-ED8B00?style=flat&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05033?style=flat&logo=git&logoColor=white)
+![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat&logo=pytest&logoColor=white)
+
+---
+
+## Logros y Reconocimientos
+
+- **1.er puesto Hackathon Devoteam y Google Madrid (Nov. 2026, 1.º/6):** cumplimiento del 100 % de hitos en equipo (`Hogar Kit`).
+- **Open Source - XERJ (Oct. 2026):** módulo TypeScript (~250 líneas en 4 archivos) seleccionado para su Corpus Hub público como implementación de referencia.
+- **Generación Talento - Fundación Princesa de Girona (Nov. 2026):** mentoring y Tech Experience en BBVA (Agile, Design Thinking e IA).
+- **Otros retos:** Samsung Dev Challenge 2026 (4.º/9) | Hackathons Nuwe 2024: CaixaBank (18.º/400, entrevista con Tech Lead) y Schneider Electric (24.º/1.316).
 
 ---
 
 ## Contacto
 
-Si buscas a un desarrollador comprometido, con iniciativa técnica y muchas ganas de aportar valor a tu equipo, ¡estaré encantado de conversar!
+Abierto a oportunidades como **Data Engineer**, **AI Developer** o **Backend**. Encantado de conectar:
 
-- **LinkedIn:** [linkedin.com/in/omarlengua](https://www.linkedin.com/in/omarlengua)
+- **Portfolio:** [omarlsant.github.io/omarlsant-portfolio](https://omarlsant.github.io/omarlsant-portfolio/)
+- **LinkedIn:** [linkedin.com/in/omar-lengua](https://www.linkedin.com/in/omar-lengua/)
 - **Email:** [omarns21@gmail.com](mailto:omarns21@gmail.com)
-- **GitHub:** [github.com/Omarlsant](https://github.com/Omarlsant)
-
----
-
-## Estadísticas de GitHub
-
-[![My Awesome Stats](https://awesome-github-stats.azurewebsites.net/user-stats/omarlsant?cardType=level&theme=flag-india&fontFamily=Antonio&preferLogin=false)](https://git.io/awesome-stats-card)
+- **GitHub:** [github.com/omarlsant](https://github.com/omarlsant)
