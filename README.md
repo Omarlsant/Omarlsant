@@ -1,5 +1,5 @@
 # Omar Lengua Suárez
-### Data Engineer | SQL, Python, PySpark, Azure, GCP y GenAI Aplicada
+### Data Engineer | SQL, Python, PySpark, Azure y GenAI Aplicada
 
 Madrid, España | **Disponibilidad inmediata** (híbrido o remoto) | Inglés B2
 
